@@ -1,0 +1,2553 @@
+VERSION "Dyness-HV-CAN-v1.20 + T21 combiner 2026-12-29"
+
+NS_ :
+ BS_
+ BU_
+ BO_
+ SG_
+ CM_
+ BA_
+ BA_DEF_
+ BA_DEF_DEF_
+ VAL_
+
+BS_:
+BU_: Vector__XXX
+
+BO_ 1056 Dyness_Query_Ensemble_Info_Std: 8 Vector__XXX
+ SG_ Ensemble_Info_Request : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500544 Dyness_Query_Ensemble_Info_Ext: 8 Vector__XXX
+ SG_ Ensemble_Info_Request : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500560 Dyness_Pack_Status_Addr_0: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500576 Dyness_Voltage_Current_Limits_Addr_0: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500592 Dyness_Cell_Voltage_Extrema_Addr_0: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Voltage_Battery : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Voltage_Battery : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500608 Dyness_Cell_Temperature_Extrema_Addr_0: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Temperature_Battery : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Temperature_Battery : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500624 Dyness_Basic_Status_Addr_0: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Count : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500640 Dyness_Module_Voltage_Extrema_Addr_0: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Voltage_Module : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Voltage_Module : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500656 Dyness_Module_Temperature_Extrema_Addr_0: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Temperature_Module : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Temperature_Module : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500672 Dyness_Charge_Discharge_Inhibition_Addr_0: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500688 Dyness_Extended_Fault_1_Addr_0: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500768 Dyness_Serial_Number_ASCII_Addr_0: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500784 Dyness_Manufacturer_ASCII_Addr_0: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500800 Dyness_System_Type_Addr_0: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513104 Dyness_Version_Info_Addr_0: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513120 Dyness_System_Parameters_Addr_0: 8 Vector__XXX
+ SG_ Cells_Per_Battery : 0|16@1+ (1,0) [0|65535] "cells" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516928 Dyness_Sleep_Awake_Command_Addr_0: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516944 Dyness_Charge_Discharge_Command_Addr_0: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516960 Dyness_Set_System_Module_Info_Addr_0: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516992 Dyness_Mask_Communication_Error_Addr_0: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517008 Dyness_Mask_Command_Response_Addr_0: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500561 Dyness_Pack_Status_Addr_1: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500577 Dyness_Voltage_Current_Limits_Addr_1: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500593 Dyness_Cell_Voltage_Extrema_Addr_1: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500609 Dyness_Cell_Temperature_Extrema_Addr_1: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500625 Dyness_Basic_Status_Addr_1: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500641 Dyness_Module_Voltage_Extrema_Addr_1: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500657 Dyness_Module_Temperature_Extrema_Addr_1: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500673 Dyness_Charge_Discharge_Inhibition_Addr_1: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500689 Dyness_Extended_Fault_1_Addr_1: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500769 Dyness_Serial_Number_ASCII_Addr_1: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500785 Dyness_Manufacturer_ASCII_Addr_1: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500801 Dyness_System_Type_Addr_1: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513105 Dyness_Version_Info_Addr_1: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513121 Dyness_System_Parameters_Addr_1: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516929 Dyness_Sleep_Awake_Command_Addr_1: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516945 Dyness_Charge_Discharge_Command_Addr_1: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516961 Dyness_Set_System_Module_Info_Addr_1: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516993 Dyness_Mask_Communication_Error_Addr_1: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517009 Dyness_Mask_Command_Response_Addr_1: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500562 Dyness_Pack_Status_Addr_2: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500578 Dyness_Voltage_Current_Limits_Addr_2: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500594 Dyness_Cell_Voltage_Extrema_Addr_2: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500610 Dyness_Cell_Temperature_Extrema_Addr_2: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500626 Dyness_Basic_Status_Addr_2: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500642 Dyness_Module_Voltage_Extrema_Addr_2: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500658 Dyness_Module_Temperature_Extrema_Addr_2: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500674 Dyness_Charge_Discharge_Inhibition_Addr_2: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500690 Dyness_Extended_Fault_1_Addr_2: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500770 Dyness_Serial_Number_ASCII_Addr_2: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500786 Dyness_Manufacturer_ASCII_Addr_2: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500802 Dyness_System_Type_Addr_2: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513106 Dyness_Version_Info_Addr_2: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513122 Dyness_System_Parameters_Addr_2: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516930 Dyness_Sleep_Awake_Command_Addr_2: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516946 Dyness_Charge_Discharge_Command_Addr_2: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516962 Dyness_Set_System_Module_Info_Addr_2: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516994 Dyness_Mask_Communication_Error_Addr_2: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517010 Dyness_Mask_Command_Response_Addr_2: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500563 Dyness_Pack_Status_Addr_3: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500579 Dyness_Voltage_Current_Limits_Addr_3: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500595 Dyness_Cell_Voltage_Extrema_Addr_3: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500611 Dyness_Cell_Temperature_Extrema_Addr_3: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500627 Dyness_Basic_Status_Addr_3: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500643 Dyness_Module_Voltage_Extrema_Addr_3: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500659 Dyness_Module_Temperature_Extrema_Addr_3: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500675 Dyness_Charge_Discharge_Inhibition_Addr_3: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500691 Dyness_Extended_Fault_1_Addr_3: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500771 Dyness_Serial_Number_ASCII_Addr_3: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500787 Dyness_Manufacturer_ASCII_Addr_3: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500803 Dyness_System_Type_Addr_3: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513107 Dyness_Version_Info_Addr_3: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513123 Dyness_System_Parameters_Addr_3: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516931 Dyness_Sleep_Awake_Command_Addr_3: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516947 Dyness_Charge_Discharge_Command_Addr_3: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516963 Dyness_Set_System_Module_Info_Addr_3: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516995 Dyness_Mask_Communication_Error_Addr_3: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517011 Dyness_Mask_Command_Response_Addr_3: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500564 Dyness_Pack_Status_Addr_4: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500580 Dyness_Voltage_Current_Limits_Addr_4: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500596 Dyness_Cell_Voltage_Extrema_Addr_4: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500612 Dyness_Cell_Temperature_Extrema_Addr_4: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500628 Dyness_Basic_Status_Addr_4: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500644 Dyness_Module_Voltage_Extrema_Addr_4: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500660 Dyness_Module_Temperature_Extrema_Addr_4: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500676 Dyness_Charge_Discharge_Inhibition_Addr_4: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500692 Dyness_Extended_Fault_1_Addr_4: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500772 Dyness_Serial_Number_ASCII_Addr_4: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500788 Dyness_Manufacturer_ASCII_Addr_4: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500804 Dyness_System_Type_Addr_4: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513108 Dyness_Version_Info_Addr_4: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513124 Dyness_System_Parameters_Addr_4: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516932 Dyness_Sleep_Awake_Command_Addr_4: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516948 Dyness_Charge_Discharge_Command_Addr_4: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516964 Dyness_Set_System_Module_Info_Addr_4: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516996 Dyness_Mask_Communication_Error_Addr_4: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517012 Dyness_Mask_Command_Response_Addr_4: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500565 Dyness_Pack_Status_Addr_5: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500581 Dyness_Voltage_Current_Limits_Addr_5: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500597 Dyness_Cell_Voltage_Extrema_Addr_5: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500613 Dyness_Cell_Temperature_Extrema_Addr_5: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500629 Dyness_Basic_Status_Addr_5: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500645 Dyness_Module_Voltage_Extrema_Addr_5: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500661 Dyness_Module_Temperature_Extrema_Addr_5: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500677 Dyness_Charge_Discharge_Inhibition_Addr_5: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500693 Dyness_Extended_Fault_1_Addr_5: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500773 Dyness_Serial_Number_ASCII_Addr_5: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500789 Dyness_Manufacturer_ASCII_Addr_5: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500805 Dyness_System_Type_Addr_5: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513109 Dyness_Version_Info_Addr_5: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513125 Dyness_System_Parameters_Addr_5: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516933 Dyness_Sleep_Awake_Command_Addr_5: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516949 Dyness_Charge_Discharge_Command_Addr_5: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516965 Dyness_Set_System_Module_Info_Addr_5: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516997 Dyness_Mask_Communication_Error_Addr_5: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517013 Dyness_Mask_Command_Response_Addr_5: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500566 Dyness_Pack_Status_Addr_6: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500582 Dyness_Voltage_Current_Limits_Addr_6: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500598 Dyness_Cell_Voltage_Extrema_Addr_6: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500614 Dyness_Cell_Temperature_Extrema_Addr_6: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500630 Dyness_Basic_Status_Addr_6: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500646 Dyness_Module_Voltage_Extrema_Addr_6: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500662 Dyness_Module_Temperature_Extrema_Addr_6: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500678 Dyness_Charge_Discharge_Inhibition_Addr_6: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500694 Dyness_Extended_Fault_1_Addr_6: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500774 Dyness_Serial_Number_ASCII_Addr_6: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500790 Dyness_Manufacturer_ASCII_Addr_6: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500806 Dyness_System_Type_Addr_6: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513110 Dyness_Version_Info_Addr_6: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513126 Dyness_System_Parameters_Addr_6: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516934 Dyness_Sleep_Awake_Command_Addr_6: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516950 Dyness_Charge_Discharge_Command_Addr_6: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516966 Dyness_Set_System_Module_Info_Addr_6: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516998 Dyness_Mask_Communication_Error_Addr_6: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517014 Dyness_Mask_Command_Response_Addr_6: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500567 Dyness_Pack_Status_Addr_7: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500583 Dyness_Voltage_Current_Limits_Addr_7: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500599 Dyness_Cell_Voltage_Extrema_Addr_7: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500615 Dyness_Cell_Temperature_Extrema_Addr_7: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500631 Dyness_Basic_Status_Addr_7: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500647 Dyness_Module_Voltage_Extrema_Addr_7: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500663 Dyness_Module_Temperature_Extrema_Addr_7: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500679 Dyness_Charge_Discharge_Inhibition_Addr_7: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500695 Dyness_Extended_Fault_1_Addr_7: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500775 Dyness_Serial_Number_ASCII_Addr_7: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500791 Dyness_Manufacturer_ASCII_Addr_7: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500807 Dyness_System_Type_Addr_7: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513111 Dyness_Version_Info_Addr_7: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513127 Dyness_System_Parameters_Addr_7: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516935 Dyness_Sleep_Awake_Command_Addr_7: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516951 Dyness_Charge_Discharge_Command_Addr_7: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516967 Dyness_Set_System_Module_Info_Addr_7: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147516999 Dyness_Mask_Communication_Error_Addr_7: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517015 Dyness_Mask_Command_Response_Addr_7: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500568 Dyness_Pack_Status_Addr_8: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500584 Dyness_Voltage_Current_Limits_Addr_8: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500600 Dyness_Cell_Voltage_Extrema_Addr_8: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500616 Dyness_Cell_Temperature_Extrema_Addr_8: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500632 Dyness_Basic_Status_Addr_8: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500648 Dyness_Module_Voltage_Extrema_Addr_8: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500664 Dyness_Module_Temperature_Extrema_Addr_8: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500680 Dyness_Charge_Discharge_Inhibition_Addr_8: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500696 Dyness_Extended_Fault_1_Addr_8: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500776 Dyness_Serial_Number_ASCII_Addr_8: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500792 Dyness_Manufacturer_ASCII_Addr_8: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500808 Dyness_System_Type_Addr_8: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513112 Dyness_Version_Info_Addr_8: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513128 Dyness_System_Parameters_Addr_8: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516936 Dyness_Sleep_Awake_Command_Addr_8: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516952 Dyness_Charge_Discharge_Command_Addr_8: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516968 Dyness_Set_System_Module_Info_Addr_8: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517000 Dyness_Mask_Communication_Error_Addr_8: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517016 Dyness_Mask_Command_Response_Addr_8: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500569 Dyness_Pack_Status_Addr_9: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500585 Dyness_Voltage_Current_Limits_Addr_9: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500601 Dyness_Cell_Voltage_Extrema_Addr_9: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500617 Dyness_Cell_Temperature_Extrema_Addr_9: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500633 Dyness_Basic_Status_Addr_9: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500649 Dyness_Module_Voltage_Extrema_Addr_9: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500665 Dyness_Module_Temperature_Extrema_Addr_9: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500681 Dyness_Charge_Discharge_Inhibition_Addr_9: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500697 Dyness_Extended_Fault_1_Addr_9: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500777 Dyness_Serial_Number_ASCII_Addr_9: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500793 Dyness_Manufacturer_ASCII_Addr_9: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500809 Dyness_System_Type_Addr_9: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513113 Dyness_Version_Info_Addr_9: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513129 Dyness_System_Parameters_Addr_9: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516937 Dyness_Sleep_Awake_Command_Addr_9: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516953 Dyness_Charge_Discharge_Command_Addr_9: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516969 Dyness_Set_System_Module_Info_Addr_9: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517001 Dyness_Mask_Communication_Error_Addr_9: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517017 Dyness_Mask_Command_Response_Addr_9: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500570 Dyness_Pack_Status_Addr_A: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500586 Dyness_Voltage_Current_Limits_Addr_A: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500602 Dyness_Cell_Voltage_Extrema_Addr_A: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500618 Dyness_Cell_Temperature_Extrema_Addr_A: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500634 Dyness_Basic_Status_Addr_A: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500650 Dyness_Module_Voltage_Extrema_Addr_A: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500666 Dyness_Module_Temperature_Extrema_Addr_A: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500682 Dyness_Charge_Discharge_Inhibition_Addr_A: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500698 Dyness_Extended_Fault_1_Addr_A: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500778 Dyness_Serial_Number_ASCII_Addr_A: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500794 Dyness_Manufacturer_ASCII_Addr_A: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500810 Dyness_System_Type_Addr_A: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513114 Dyness_Version_Info_Addr_A: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513130 Dyness_System_Parameters_Addr_A: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516938 Dyness_Sleep_Awake_Command_Addr_A: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516954 Dyness_Charge_Discharge_Command_Addr_A: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516970 Dyness_Set_System_Module_Info_Addr_A: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517002 Dyness_Mask_Communication_Error_Addr_A: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517018 Dyness_Mask_Command_Response_Addr_A: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500571 Dyness_Pack_Status_Addr_B: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500587 Dyness_Voltage_Current_Limits_Addr_B: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500603 Dyness_Cell_Voltage_Extrema_Addr_B: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500619 Dyness_Cell_Temperature_Extrema_Addr_B: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500635 Dyness_Basic_Status_Addr_B: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500651 Dyness_Module_Voltage_Extrema_Addr_B: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500667 Dyness_Module_Temperature_Extrema_Addr_B: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500683 Dyness_Charge_Discharge_Inhibition_Addr_B: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500699 Dyness_Extended_Fault_1_Addr_B: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500779 Dyness_Serial_Number_ASCII_Addr_B: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500795 Dyness_Manufacturer_ASCII_Addr_B: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500811 Dyness_System_Type_Addr_B: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513115 Dyness_Version_Info_Addr_B: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513131 Dyness_System_Parameters_Addr_B: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516939 Dyness_Sleep_Awake_Command_Addr_B: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516955 Dyness_Charge_Discharge_Command_Addr_B: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516971 Dyness_Set_System_Module_Info_Addr_B: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517003 Dyness_Mask_Communication_Error_Addr_B: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517019 Dyness_Mask_Command_Response_Addr_B: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500572 Dyness_Pack_Status_Addr_C: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500588 Dyness_Voltage_Current_Limits_Addr_C: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500604 Dyness_Cell_Voltage_Extrema_Addr_C: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500620 Dyness_Cell_Temperature_Extrema_Addr_C: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500636 Dyness_Basic_Status_Addr_C: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500652 Dyness_Module_Voltage_Extrema_Addr_C: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500668 Dyness_Module_Temperature_Extrema_Addr_C: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500684 Dyness_Charge_Discharge_Inhibition_Addr_C: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500700 Dyness_Extended_Fault_1_Addr_C: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500780 Dyness_Serial_Number_ASCII_Addr_C: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500796 Dyness_Manufacturer_ASCII_Addr_C: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500812 Dyness_System_Type_Addr_C: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513116 Dyness_Version_Info_Addr_C: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513132 Dyness_System_Parameters_Addr_C: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516940 Dyness_Sleep_Awake_Command_Addr_C: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516956 Dyness_Charge_Discharge_Command_Addr_C: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516972 Dyness_Set_System_Module_Info_Addr_C: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517004 Dyness_Mask_Communication_Error_Addr_C: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517020 Dyness_Mask_Command_Response_Addr_C: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500573 Dyness_Pack_Status_Addr_D: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500589 Dyness_Voltage_Current_Limits_Addr_D: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500605 Dyness_Cell_Voltage_Extrema_Addr_D: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500621 Dyness_Cell_Temperature_Extrema_Addr_D: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500637 Dyness_Basic_Status_Addr_D: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500653 Dyness_Module_Voltage_Extrema_Addr_D: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500669 Dyness_Module_Temperature_Extrema_Addr_D: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500685 Dyness_Charge_Discharge_Inhibition_Addr_D: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500701 Dyness_Extended_Fault_1_Addr_D: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500781 Dyness_Serial_Number_ASCII_Addr_D: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500797 Dyness_Manufacturer_ASCII_Addr_D: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500813 Dyness_System_Type_Addr_D: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513117 Dyness_Version_Info_Addr_D: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513133 Dyness_System_Parameters_Addr_D: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516941 Dyness_Sleep_Awake_Command_Addr_D: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516957 Dyness_Charge_Discharge_Command_Addr_D: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516973 Dyness_Set_System_Module_Info_Addr_D: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517005 Dyness_Mask_Communication_Error_Addr_D: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517021 Dyness_Mask_Command_Response_Addr_D: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500574 Dyness_Pack_Status_Addr_E: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500590 Dyness_Voltage_Current_Limits_Addr_E: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500606 Dyness_Cell_Voltage_Extrema_Addr_E: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500622 Dyness_Cell_Temperature_Extrema_Addr_E: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500638 Dyness_Basic_Status_Addr_E: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500654 Dyness_Module_Voltage_Extrema_Addr_E: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500670 Dyness_Module_Temperature_Extrema_Addr_E: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500686 Dyness_Charge_Discharge_Inhibition_Addr_E: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500702 Dyness_Extended_Fault_1_Addr_E: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500782 Dyness_Serial_Number_ASCII_Addr_E: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500798 Dyness_Manufacturer_ASCII_Addr_E: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500814 Dyness_System_Type_Addr_E: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513118 Dyness_Version_Info_Addr_E: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513134 Dyness_System_Parameters_Addr_E: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516942 Dyness_Sleep_Awake_Command_Addr_E: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516958 Dyness_Charge_Discharge_Command_Addr_E: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516974 Dyness_Set_System_Module_Info_Addr_E: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517006 Dyness_Mask_Communication_Error_Addr_E: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517022 Dyness_Mask_Command_Response_Addr_E: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500575 Dyness_Pack_Status_Addr_F: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 2147500591 Dyness_Voltage_Current_Limits_Addr_F: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 2147500607 Dyness_Cell_Voltage_Extrema_Addr_F: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500623 Dyness_Cell_Temperature_Extrema_Addr_F: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500639 Dyness_Basic_Status_Addr_F: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500655 Dyness_Module_Voltage_Extrema_Addr_F: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500671 Dyness_Module_Temperature_Extrema_Addr_F: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 2147500687 Dyness_Charge_Discharge_Inhibition_Addr_F: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147500703 Dyness_Extended_Fault_1_Addr_F: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 2147500783 Dyness_Serial_Number_ASCII_Addr_F: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500799 Dyness_Manufacturer_ASCII_Addr_F: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 2147500815 Dyness_System_Type_Addr_F: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513119 Dyness_Version_Info_Addr_F: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147513135 Dyness_System_Parameters_Addr_F: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+BO_ 2147516943 Dyness_Sleep_Awake_Command_Addr_F: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516959 Dyness_Charge_Discharge_Command_Addr_F: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147516975 Dyness_Set_System_Module_Info_Addr_F: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 2147517007 Dyness_Mask_Communication_Error_Addr_F: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2147517023 Dyness_Mask_Command_Response_Addr_F: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1057 Dyness_Pack_Status_Std: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Pack_Current : 16|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ BMS_Temperature : 32|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ SOC : 48|8@1+ (1,0) [0|100] "%" Vector__XXX
+ SG_ SOH : 56|8@1+ (1,0) [0|100] "%" Vector__XXX
+BO_ 1058 Dyness_Voltage_Current_Limits_Std: 8 Vector__XXX
+ SG_ Charge_Cutoff_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Discharge_Cutoff_Voltage : 16|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Charge_Current : 32|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+ SG_ Max_Discharge_Current : 48|16@1+ (0.1,-3000) [-3000|3553.5] "A" Vector__XXX
+BO_ 1059 Dyness_Cell_Voltage_Extrema_Std: 8 Vector__XXX
+ SG_ Max_Cell_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Cell_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 1060 Dyness_Cell_Temperature_Extrema_Std: 8 Vector__XXX
+ SG_ Max_Cell_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Cell_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Cell_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Cell_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 1061 Dyness_Basic_Status_Std: 8 Vector__XXX
+ SG_ Status_Mode : 0|3@1+ (1,0) [0|7] "" Vector__XXX
+ SG_ Forced_Charge_Request : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Balance_Charge_Request : 4|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Cycle_Period : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Fault_Register : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Alarm_Register : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Protection_Register : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 1062 Dyness_Module_Voltage_Extrema_Std: 8 Vector__XXX
+ SG_ Max_Module_Voltage : 0|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Module_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Max_Module_Voltage_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Voltage_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 1063 Dyness_Module_Temperature_Extrema_Std: 8 Vector__XXX
+ SG_ Max_Module_Temperature : 0|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Min_Module_Temperature : 16|16@1+ (0.1,-100) [-100|6453.5] "degC" Vector__XXX
+ SG_ Max_Module_Temperature_Number : 32|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Min_Module_Temperature_Number : 48|16@1+ (1,0) [0|65535] "" Vector__XXX
+BO_ 1064 Dyness_Charge_Discharge_Inhibition_Std: 8 Vector__XXX
+ SG_ Charge_Forbidden : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Forbidden : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1065 Dyness_Extended_Fault_1_Std: 8 Vector__XXX
+ SG_ Shutdown_Circuit_Error : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ BMIC_Error : 1|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Internal_Bus_Error : 2|1@1+ (1,0) [0|1] "" Vector__XXX
+ SG_ Self_Test_Error : 3|1@1+ (1,0) [0|1] "" Vector__XXX
+BO_ 1070 Dyness_Serial_Number_ASCII_Std: 8 Vector__XXX
+ SG_ Serial_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Serial_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 1071 Dyness_Manufacturer_ASCII_Std: 8 Vector__XXX
+ SG_ Manufacturer_Char_0 : 0|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_1 : 8|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_2 : 16|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_3 : 24|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_4 : 32|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_5 : 40|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_6 : 48|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+ SG_ Manufacturer_Char_7 : 56|8@1+ (1,0) [0|127] "ASCII" Vector__XXX
+BO_ 1072 Dyness_System_Type_Std: 8 Vector__XXX
+ SG_ System_Type : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1568 Dyness_Sleep_Awake_Command_Std: 8 Vector__XXX
+ SG_ Sleep_Awake_Control : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1569 Dyness_Charge_Discharge_Command_Std: 8 Vector__XXX
+ SG_ Charge_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Discharge_Command : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1570 Dyness_Set_System_Module_Info_Std: 8 Vector__XXX
+ SG_ System_Model : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Total_Module_Number : 8|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Module_Capacity_Ah : 16|8@1+ (1,0) [0|255] "Ah" Vector__XXX
+BO_ 1572 Dyness_Mask_Communication_Error_Std: 8 Vector__XXX
+ SG_ Mask_External_Communication_Error : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1573 Dyness_Mask_Command_Response_Std: 8 Vector__XXX
+ SG_ System_Can_Act_Command : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1841 Dyness_Version_Info_Std: 8 Vector__XXX
+ SG_ Hardware_Version_Code : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Major : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Hardware_Version_Minor : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Major : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Minor : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Major : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Software_Dev_Minor : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 1842 Dyness_System_Parameters_Std: 8 Vector__XXX
+ SG_ Battery_Module_Qty : 0|16@1+ (1,0) [0|65535] "modules" Vector__XXX
+ SG_ Series_Module_Qty : 16|8@1+ (1,0) [0|255] "modules" Vector__XXX
+ SG_ Cells_Per_Module : 24|8@1+ (1,0) [0|255] "cells" Vector__XXX
+ SG_ Voltage_Level : 32|16@1+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ Ah_Number : 48|16@1+ (1,0) [0|65535] "Ah" Vector__XXX
+
+BO_ 2566887169 Dyness_Cells_B1: 8 Vector__XXX
+ SG_ First_Cell : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_1 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_2 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_2 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_3 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_3 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566887425 Dyness_Probes_B1: 8 Vector__XXX
+ SG_ First_Probe : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Temperature_1 : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_2 : 16|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_3 : 24|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_4 : 32|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_5 : 40|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_6 : 48|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566887937 Dyness_Summary_B1: 8 Vector__XXX
+ SG_ Sequence M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S40_Raw_B1 m64 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S41_Raw_B1 m65 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Pack_Voltage m64 : 24|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Current m64 : 40|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ S40_Raw_B7 m64 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Max_Cell_Voltage m65 : 24|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage m65 : 40|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Module_Count m65 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910465 Dyness_Voltage_B1: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 32|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910721 Dyness_Current_B1: 8 Vector__XXX
+ SG_ Max_Temperature : 0|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Min_Temperature : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Current : 16|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910977 Dyness_Locations_B1: 8 Vector__XXX
+ SG_ Candidate_Hottest_Module : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Candidate_Coldest_Module : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Max_Voltage_Module : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Min_Voltage_Module : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911233 Dyness_F5_B1: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911489 Dyness_F6_B1: 8 Vector__XXX
+ SG_ Raw_W0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Raw_W2 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Raw_B4 : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+BO_ 2566887170 Dyness_Cells_B2: 8 Vector__XXX
+ SG_ First_Cell : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_1 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_2 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_2 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_3 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_3 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566887426 Dyness_Probes_B2: 8 Vector__XXX
+ SG_ First_Probe : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Temperature_1 : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_2 : 16|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_3 : 24|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_4 : 32|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_5 : 40|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_6 : 48|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566887938 Dyness_Summary_B2: 8 Vector__XXX
+ SG_ Sequence M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S40_Raw_B1 m64 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S41_Raw_B1 m65 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Pack_Voltage m64 : 24|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Current m64 : 40|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ S40_Raw_B7 m64 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Max_Cell_Voltage m65 : 24|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage m65 : 40|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Module_Count m65 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910466 Dyness_Voltage_B2: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 32|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910722 Dyness_Current_B2: 8 Vector__XXX
+ SG_ Max_Temperature : 0|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Min_Temperature : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Current : 16|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910978 Dyness_Locations_B2: 8 Vector__XXX
+ SG_ Candidate_Hottest_Module : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Candidate_Coldest_Module : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Max_Voltage_Module : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Min_Voltage_Module : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911234 Dyness_F5_B2: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911490 Dyness_F6_B2: 8 Vector__XXX
+ SG_ Raw_W0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Raw_W2 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Raw_B4 : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+BO_ 2566887171 Dyness_Cells_B3: 8 Vector__XXX
+ SG_ First_Cell : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_1 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_2 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_2 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Cell_Code_3 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Adjacent_3 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566887427 Dyness_Probes_B3: 8 Vector__XXX
+ SG_ First_Probe : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Temperature_1 : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_2 : 16|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_3 : 24|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_4 : 32|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_5 : 40|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Temperature_6 : 48|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566887939 Dyness_Summary_B3: 8 Vector__XXX
+ SG_ Sequence M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S40_Raw_B1 m64 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S41_Raw_B1 m65 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Pack_Voltage m64 : 24|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Current m64 : 40|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ S40_Raw_B7 m64 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Max_Cell_Voltage m65 : 24|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage m65 : 40|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Module_Count m65 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910467 Dyness_Voltage_B3: 8 Vector__XXX
+ SG_ Pack_Voltage : 0|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ Max_Cell_Voltage : 16|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Min_Cell_Voltage : 32|16@1+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910723 Dyness_Current_B3: 8 Vector__XXX
+ SG_ Max_Temperature : 0|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Min_Temperature : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ Current : 16|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566910979 Dyness_Locations_B3: 8 Vector__XXX
+ SG_ Candidate_Hottest_Module : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Candidate_Coldest_Module : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Max_Voltage_Module : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Min_Voltage_Module : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911235 Dyness_F5_B3: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Battery_Address : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911491 Dyness_F6_B3: 8 Vector__XXX
+ SG_ Raw_W0 : 0|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Raw_W2 : 16|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Raw_B4 : 32|32@1+ (1,0) [0|4294967295] "" Vector__XXX
+BO_ 2566887936 Dyness_Master_9A00: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566888400 Dyness_Raw_9BD0: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566889472 Dyness_Raw_A000: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566889473 Dyness_Raw_A001: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566911232 Dyness_Raw_F500: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2164235769 Dyness_Raw_9DF9: 8 Vector__XXX
+ SG_ Raw_B0 : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B3 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Raw_B7 : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566888146 Dyness_Combiner_CAN0: 8 Vector__XXX
+ SG_ Sequence M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Current m0 : 8|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ Pack_Voltage m0 : 24|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ S00_Raw_B5 m0 : 40|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S03_Raw_B1 m3 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Remaining_Energy m3 : 24|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ Total_Energy m3 : 40|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ S0C_Raw_B1 m12 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0C_Raw_B4 m12 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Experimental_Charge_Wh m12 : 16|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ Experimental_Discharge_Wh m12 : 40|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ S01_Raw_B1 m1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B2 m1 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B3 m1 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B4 m1 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B5 m1 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B6 m1 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B1 m2 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B2 m2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B3 m2 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B4 m2 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B5 m2 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B6 m2 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B1 m4 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B2 m4 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B3 m4 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B4 m4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B5 m4 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B6 m4 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B1 m5 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B2 m5 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B3 m5 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B4 m5 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B5 m5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B6 m5 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B1 m6 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B2 m6 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B3 m6 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B4 m6 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B5 m6 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B6 m6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B1 m7 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B2 m7 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B3 m7 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B4 m7 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B5 m7 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B6 m7 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B1 m8 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B2 m8 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B3 m8 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B4 m8 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B5 m8 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B6 m8 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B1 m9 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B2 m9 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B3 m9 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B4 m9 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B5 m9 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B6 m9 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B1 m10 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B2 m10 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B3 m10 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B4 m10 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B5 m10 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B6 m10 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B1 m11 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B2 m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B3 m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B4 m11 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B5 m11 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B6 m11 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B1 m13 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B2 m13 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B3 m13 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B4 m13 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B5 m13 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B6 m13 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B1 m14 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B2 m14 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B3 m14 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B4 m14 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B5 m14 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B6 m14 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+BO_ 2566888185 Dyness_Combiner_CAN1: 8 Vector__XXX
+ SG_ Sequence M : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Check_Byte : 56|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Current m0 : 8|16@1+ (-0.1,3200) [-3353.5|3200] "A" Vector__XXX
+ SG_ Pack_Voltage m0 : 24|16@1+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ S00_Raw_B5 m0 : 40|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S03_Raw_B1 m3 : 8|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Remaining_Energy m3 : 24|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ Total_Energy m3 : 40|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ S0C_Raw_B1 m12 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0C_Raw_B4 m12 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ Experimental_Charge_Wh m12 : 16|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ Experimental_Discharge_Wh m12 : 40|16@1+ (10,0) [0|655350] "Wh" Vector__XXX
+ SG_ S01_Raw_B1 m1 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B2 m1 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B3 m1 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B4 m1 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B5 m1 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S01_Raw_B6 m1 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B1 m2 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B2 m2 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B3 m2 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B4 m2 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B5 m2 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S02_Raw_B6 m2 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B1 m4 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B2 m4 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B3 m4 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B4 m4 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B5 m4 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S04_Raw_B6 m4 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B1 m5 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B2 m5 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B3 m5 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B4 m5 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B5 m5 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S05_Raw_B6 m5 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B1 m6 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B2 m6 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B3 m6 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B4 m6 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B5 m6 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S06_Raw_B6 m6 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B1 m7 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B2 m7 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B3 m7 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B4 m7 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B5 m7 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S07_Raw_B6 m7 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B1 m8 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B2 m8 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B3 m8 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B4 m8 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B5 m8 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S08_Raw_B6 m8 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B1 m9 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B2 m9 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B3 m9 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B4 m9 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B5 m9 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S09_Raw_B6 m9 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B1 m10 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B2 m10 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B3 m10 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B4 m10 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B5 m10 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0A_Raw_B6 m10 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B1 m11 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B2 m11 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B3 m11 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B4 m11 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B5 m11 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0B_Raw_B6 m11 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B1 m13 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B2 m13 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B3 m13 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B4 m13 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B5 m13 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0D_Raw_B6 m13 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B1 m14 : 8|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B2 m14 : 16|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B3 m14 : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B4 m14 : 32|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B5 m14 : 40|8@1+ (1,0) [0|255] "" Vector__XXX
+ SG_ S0E_Raw_B6 m14 : 48|8@1+ (1,0) [0|255] "" Vector__XXX
+
+CM_ BO_ 1056 "11-bit broadcast query; byte 0 is 0, rest reserved.";
+CM_ BO_ 2147500544 "29-bit broadcast query; byte 0 is 0, rest reserved.";
+CM_ BO_ 2147500560 "Pack status, address 0.";
+CM_ BO_ 2147500576 "Voltage/current limits, address 0.";
+CM_ BO_ 2147500592 "CAN0 T21 cell extrema. Location words identify towers 1-3. Minimum selects the 0x18FF97xx code interpretation.";
+CM_ BO_ 2147500608 "CAN0 T21 temperature extrema and tower numbers 1-3.";
+CM_ BO_ 2147500624 "CAN0 combined state, cycle count, fault, alarm and protection words.";
+CM_ BO_ 2147500640 "CAN0 T21 cell voltage extrema with module numbers 1-6. Combine with battery numbers from 0x4230.";
+CM_ BO_ 2147500656 "CAN0 T21 temperature extrema with module numbers 1-6. Combine with 0x4240.";
+CM_ BO_ 2147500688 "Extended fault register 1, address 0.";
+CM_ BO_ 2147500768 "Serial-number ASCII, address 0.";
+CM_ BO_ 2147500784 "Manufacturer ASCII, address 0.";
+CM_ BO_ 2147500800 "Observed 3 on three parallel T21 towers. Possible tower count, unconfirmed. Protocol v1.20 system type 3 denotes T7.";
+CM_ BO_ 2147513104 "Hardware/software version info, address 0.";
+CM_ BO_ 2147513120 "CAN0 T21 system parameters. 180 cells per tower = 6 modules x 30 cells. Observed 576 V and 111 Ah.";
+CM_ BO_ 2147516928 "Sleep/awake command, address 0; no response.";
+CM_ BO_ 2147516944 "Charge/discharge command, address 0; no response.";
+CM_ BO_ 2147516960 "Set system model/module information, address 0.";
+CM_ BO_ 2147516992 "Temporary external communication-error masking command, address 0.";
+CM_ BO_ 2147517008 "Response to communication-error masking command, address 0.";
+CM_ BO_ 2147500561 "Pack status, address 1.";
+CM_ BO_ 2147500577 "Voltage/current limits, address 1.";
+CM_ BO_ 2147500593 "Cell voltage extrema, address 1.";
+CM_ BO_ 2147500609 "Cell temperature extrema, address 1.";
+CM_ BO_ 2147500625 "Basic status, cycle, fault, alarm and protection, address 1.";
+CM_ BO_ 2147500641 "Module voltage extrema, address 1.";
+CM_ BO_ 2147500657 "Module temperature extrema, address 1.";
+CM_ BO_ 2147500673 "Charge/discharge inhibition, address 1.";
+CM_ BO_ 2147500689 "Extended fault register 1, address 1.";
+CM_ BO_ 2147500769 "Serial-number ASCII, address 1.";
+CM_ BO_ 2147500785 "Manufacturer ASCII, address 1.";
+CM_ BO_ 2147500801 "System/battery type, address 1.";
+CM_ BO_ 2147513105 "Hardware/software version info, address 1.";
+CM_ BO_ 2147513121 "System parameters, address 1.";
+CM_ BO_ 2147516929 "Sleep/awake command, address 1; no response.";
+CM_ BO_ 2147516945 "Charge/discharge command, address 1; no response.";
+CM_ BO_ 2147516961 "Set system model/module information, address 1.";
+CM_ BO_ 2147516993 "Temporary external communication-error masking command, address 1.";
+CM_ BO_ 2147517009 "Response to communication-error masking command, address 1.";
+CM_ BO_ 2147500562 "Pack status, address 2.";
+CM_ BO_ 2147500578 "Voltage/current limits, address 2.";
+CM_ BO_ 2147500594 "Cell voltage extrema, address 2.";
+CM_ BO_ 2147500610 "Cell temperature extrema, address 2.";
+CM_ BO_ 2147500626 "Basic status, cycle, fault, alarm and protection, address 2.";
+CM_ BO_ 2147500642 "Module voltage extrema, address 2.";
+CM_ BO_ 2147500658 "Module temperature extrema, address 2.";
+CM_ BO_ 2147500674 "Charge/discharge inhibition, address 2.";
+CM_ BO_ 2147500690 "Extended fault register 1, address 2.";
+CM_ BO_ 2147500770 "Serial-number ASCII, address 2.";
+CM_ BO_ 2147500786 "Manufacturer ASCII, address 2.";
+CM_ BO_ 2147500802 "System/battery type, address 2.";
+CM_ BO_ 2147513106 "Hardware/software version info, address 2.";
+CM_ BO_ 2147513122 "System parameters, address 2.";
+CM_ BO_ 2147516930 "Sleep/awake command, address 2; no response.";
+CM_ BO_ 2147516946 "Charge/discharge command, address 2; no response.";
+CM_ BO_ 2147516962 "Set system model/module information, address 2.";
+CM_ BO_ 2147516994 "Temporary external communication-error masking command, address 2.";
+CM_ BO_ 2147517010 "Response to communication-error masking command, address 2.";
+CM_ BO_ 2147500563 "Pack status, address 3.";
+CM_ BO_ 2147500579 "Voltage/current limits, address 3.";
+CM_ BO_ 2147500595 "Cell voltage extrema, address 3.";
+CM_ BO_ 2147500611 "Cell temperature extrema, address 3.";
+CM_ BO_ 2147500627 "Basic status, cycle, fault, alarm and protection, address 3.";
+CM_ BO_ 2147500643 "Module voltage extrema, address 3.";
+CM_ BO_ 2147500659 "Module temperature extrema, address 3.";
+CM_ BO_ 2147500675 "Charge/discharge inhibition, address 3.";
+CM_ BO_ 2147500691 "Extended fault register 1, address 3.";
+CM_ BO_ 2147500771 "Serial-number ASCII, address 3.";
+CM_ BO_ 2147500787 "Manufacturer ASCII, address 3.";
+CM_ BO_ 2147500803 "System/battery type, address 3.";
+CM_ BO_ 2147513107 "Hardware/software version info, address 3.";
+CM_ BO_ 2147513123 "System parameters, address 3.";
+CM_ BO_ 2147516931 "Sleep/awake command, address 3; no response.";
+CM_ BO_ 2147516947 "Charge/discharge command, address 3; no response.";
+CM_ BO_ 2147516963 "Set system model/module information, address 3.";
+CM_ BO_ 2147516995 "Temporary external communication-error masking command, address 3.";
+CM_ BO_ 2147517011 "Response to communication-error masking command, address 3.";
+CM_ BO_ 2147500564 "Pack status, address 4.";
+CM_ BO_ 2147500580 "Voltage/current limits, address 4.";
+CM_ BO_ 2147500596 "Cell voltage extrema, address 4.";
+CM_ BO_ 2147500612 "Cell temperature extrema, address 4.";
+CM_ BO_ 2147500628 "Basic status, cycle, fault, alarm and protection, address 4.";
+CM_ BO_ 2147500644 "Module voltage extrema, address 4.";
+CM_ BO_ 2147500660 "Module temperature extrema, address 4.";
+CM_ BO_ 2147500676 "Charge/discharge inhibition, address 4.";
+CM_ BO_ 2147500692 "Extended fault register 1, address 4.";
+CM_ BO_ 2147500772 "Serial-number ASCII, address 4.";
+CM_ BO_ 2147500788 "Manufacturer ASCII, address 4.";
+CM_ BO_ 2147500804 "System/battery type, address 4.";
+CM_ BO_ 2147513108 "Hardware/software version info, address 4.";
+CM_ BO_ 2147513124 "System parameters, address 4.";
+CM_ BO_ 2147516932 "Sleep/awake command, address 4; no response.";
+CM_ BO_ 2147516948 "Charge/discharge command, address 4; no response.";
+CM_ BO_ 2147516964 "Set system model/module information, address 4.";
+CM_ BO_ 2147516996 "Temporary external communication-error masking command, address 4.";
+CM_ BO_ 2147517012 "Response to communication-error masking command, address 4.";
+CM_ BO_ 2147500565 "Pack status, address 5.";
+CM_ BO_ 2147500581 "Voltage/current limits, address 5.";
+CM_ BO_ 2147500597 "Cell voltage extrema, address 5.";
+CM_ BO_ 2147500613 "Cell temperature extrema, address 5.";
+CM_ BO_ 2147500629 "Basic status, cycle, fault, alarm and protection, address 5.";
+CM_ BO_ 2147500645 "Module voltage extrema, address 5.";
+CM_ BO_ 2147500661 "Module temperature extrema, address 5.";
+CM_ BO_ 2147500677 "Charge/discharge inhibition, address 5.";
+CM_ BO_ 2147500693 "Extended fault register 1, address 5.";
+CM_ BO_ 2147500773 "Serial-number ASCII, address 5.";
+CM_ BO_ 2147500789 "Manufacturer ASCII, address 5.";
+CM_ BO_ 2147500805 "System/battery type, address 5.";
+CM_ BO_ 2147513109 "Hardware/software version info, address 5.";
+CM_ BO_ 2147513125 "System parameters, address 5.";
+CM_ BO_ 2147516933 "Sleep/awake command, address 5; no response.";
+CM_ BO_ 2147516949 "Charge/discharge command, address 5; no response.";
+CM_ BO_ 2147516965 "Set system model/module information, address 5.";
+CM_ BO_ 2147516997 "Temporary external communication-error masking command, address 5.";
+CM_ BO_ 2147517013 "Response to communication-error masking command, address 5.";
+CM_ BO_ 2147500566 "Pack status, address 6.";
+CM_ BO_ 2147500582 "Voltage/current limits, address 6.";
+CM_ BO_ 2147500598 "Cell voltage extrema, address 6.";
+CM_ BO_ 2147500614 "Cell temperature extrema, address 6.";
+CM_ BO_ 2147500630 "Basic status, cycle, fault, alarm and protection, address 6.";
+CM_ BO_ 2147500646 "Module voltage extrema, address 6.";
+CM_ BO_ 2147500662 "Module temperature extrema, address 6.";
+CM_ BO_ 2147500678 "Charge/discharge inhibition, address 6.";
+CM_ BO_ 2147500694 "Extended fault register 1, address 6.";
+CM_ BO_ 2147500774 "Serial-number ASCII, address 6.";
+CM_ BO_ 2147500790 "Manufacturer ASCII, address 6.";
+CM_ BO_ 2147500806 "System/battery type, address 6.";
+CM_ BO_ 2147513110 "Hardware/software version info, address 6.";
+CM_ BO_ 2147513126 "System parameters, address 6.";
+CM_ BO_ 2147516934 "Sleep/awake command, address 6; no response.";
+CM_ BO_ 2147516950 "Charge/discharge command, address 6; no response.";
+CM_ BO_ 2147516966 "Set system model/module information, address 6.";
+CM_ BO_ 2147516998 "Temporary external communication-error masking command, address 6.";
+CM_ BO_ 2147517014 "Response to communication-error masking command, address 6.";
+CM_ BO_ 2147500567 "Pack status, address 7.";
+CM_ BO_ 2147500583 "Voltage/current limits, address 7.";
+CM_ BO_ 2147500599 "Cell voltage extrema, address 7.";
+CM_ BO_ 2147500615 "Cell temperature extrema, address 7.";
+CM_ BO_ 2147500631 "Basic status, cycle, fault, alarm and protection, address 7.";
+CM_ BO_ 2147500647 "Module voltage extrema, address 7.";
+CM_ BO_ 2147500663 "Module temperature extrema, address 7.";
+CM_ BO_ 2147500679 "Charge/discharge inhibition, address 7.";
+CM_ BO_ 2147500695 "Extended fault register 1, address 7.";
+CM_ BO_ 2147500775 "Serial-number ASCII, address 7.";
+CM_ BO_ 2147500791 "Manufacturer ASCII, address 7.";
+CM_ BO_ 2147500807 "System/battery type, address 7.";
+CM_ BO_ 2147513111 "Hardware/software version info, address 7.";
+CM_ BO_ 2147513127 "System parameters, address 7.";
+CM_ BO_ 2147516935 "Sleep/awake command, address 7; no response.";
+CM_ BO_ 2147516951 "Charge/discharge command, address 7; no response.";
+CM_ BO_ 2147516967 "Set system model/module information, address 7.";
+CM_ BO_ 2147516999 "Temporary external communication-error masking command, address 7.";
+CM_ BO_ 2147517015 "Response to communication-error masking command, address 7.";
+CM_ BO_ 2147500568 "Pack status, address 8.";
+CM_ BO_ 2147500584 "Voltage/current limits, address 8.";
+CM_ BO_ 2147500600 "Cell voltage extrema, address 8.";
+CM_ BO_ 2147500616 "Cell temperature extrema, address 8.";
+CM_ BO_ 2147500632 "Basic status, cycle, fault, alarm and protection, address 8.";
+CM_ BO_ 2147500648 "Module voltage extrema, address 8.";
+CM_ BO_ 2147500664 "Module temperature extrema, address 8.";
+CM_ BO_ 2147500680 "Charge/discharge inhibition, address 8.";
+CM_ BO_ 2147500696 "Extended fault register 1, address 8.";
+CM_ BO_ 2147500776 "Serial-number ASCII, address 8.";
+CM_ BO_ 2147500792 "Manufacturer ASCII, address 8.";
+CM_ BO_ 2147500808 "System/battery type, address 8.";
+CM_ BO_ 2147513112 "Hardware/software version info, address 8.";
+CM_ BO_ 2147513128 "System parameters, address 8.";
+CM_ BO_ 2147516936 "Sleep/awake command, address 8; no response.";
+CM_ BO_ 2147516952 "Charge/discharge command, address 8; no response.";
+CM_ BO_ 2147516968 "Set system model/module information, address 8.";
+CM_ BO_ 2147517000 "Temporary external communication-error masking command, address 8.";
+CM_ BO_ 2147517016 "Response to communication-error masking command, address 8.";
+CM_ BO_ 2147500569 "Pack status, address 9.";
+CM_ BO_ 2147500585 "Voltage/current limits, address 9.";
+CM_ BO_ 2147500601 "Cell voltage extrema, address 9.";
+CM_ BO_ 2147500617 "Cell temperature extrema, address 9.";
+CM_ BO_ 2147500633 "Basic status, cycle, fault, alarm and protection, address 9.";
+CM_ BO_ 2147500649 "Module voltage extrema, address 9.";
+CM_ BO_ 2147500665 "Module temperature extrema, address 9.";
+CM_ BO_ 2147500681 "Charge/discharge inhibition, address 9.";
+CM_ BO_ 2147500697 "Extended fault register 1, address 9.";
+CM_ BO_ 2147500777 "Serial-number ASCII, address 9.";
+CM_ BO_ 2147500793 "Manufacturer ASCII, address 9.";
+CM_ BO_ 2147500809 "System/battery type, address 9.";
+CM_ BO_ 2147513113 "Hardware/software version info, address 9.";
+CM_ BO_ 2147513129 "System parameters, address 9.";
+CM_ BO_ 2147516937 "Sleep/awake command, address 9; no response.";
+CM_ BO_ 2147516953 "Charge/discharge command, address 9; no response.";
+CM_ BO_ 2147516969 "Set system model/module information, address 9.";
+CM_ BO_ 2147517001 "Temporary external communication-error masking command, address 9.";
+CM_ BO_ 2147517017 "Response to communication-error masking command, address 9.";
+CM_ BO_ 2147500570 "Pack status, address 10.";
+CM_ BO_ 2147500586 "Voltage/current limits, address 10.";
+CM_ BO_ 2147500602 "Cell voltage extrema, address 10.";
+CM_ BO_ 2147500618 "Cell temperature extrema, address 10.";
+CM_ BO_ 2147500634 "Basic status, cycle, fault, alarm and protection, address 10.";
+CM_ BO_ 2147500650 "Module voltage extrema, address 10.";
+CM_ BO_ 2147500666 "Module temperature extrema, address 10.";
+CM_ BO_ 2147500682 "Charge/discharge inhibition, address 10.";
+CM_ BO_ 2147500698 "Extended fault register 1, address 10.";
+CM_ BO_ 2147500778 "Serial-number ASCII, address 10.";
+CM_ BO_ 2147500794 "Manufacturer ASCII, address 10.";
+CM_ BO_ 2147500810 "System/battery type, address 10.";
+CM_ BO_ 2147513114 "Hardware/software version info, address 10.";
+CM_ BO_ 2147513130 "System parameters, address 10.";
+CM_ BO_ 2147516938 "Sleep/awake command, address 10; no response.";
+CM_ BO_ 2147516954 "Charge/discharge command, address 10; no response.";
+CM_ BO_ 2147516970 "Set system model/module information, address 10.";
+CM_ BO_ 2147517002 "Temporary external communication-error masking command, address 10.";
+CM_ BO_ 2147517018 "Response to communication-error masking command, address 10.";
+CM_ BO_ 2147500571 "Pack status, address 11.";
+CM_ BO_ 2147500587 "Voltage/current limits, address 11.";
+CM_ BO_ 2147500603 "Cell voltage extrema, address 11.";
+CM_ BO_ 2147500619 "Cell temperature extrema, address 11.";
+CM_ BO_ 2147500635 "Basic status, cycle, fault, alarm and protection, address 11.";
+CM_ BO_ 2147500651 "Module voltage extrema, address 11.";
+CM_ BO_ 2147500667 "Module temperature extrema, address 11.";
+CM_ BO_ 2147500683 "Charge/discharge inhibition, address 11.";
+CM_ BO_ 2147500699 "Extended fault register 1, address 11.";
+CM_ BO_ 2147500779 "Serial-number ASCII, address 11.";
+CM_ BO_ 2147500795 "Manufacturer ASCII, address 11.";
+CM_ BO_ 2147500811 "System/battery type, address 11.";
+CM_ BO_ 2147513115 "Hardware/software version info, address 11.";
+CM_ BO_ 2147513131 "System parameters, address 11.";
+CM_ BO_ 2147516939 "Sleep/awake command, address 11; no response.";
+CM_ BO_ 2147516955 "Charge/discharge command, address 11; no response.";
+CM_ BO_ 2147516971 "Set system model/module information, address 11.";
+CM_ BO_ 2147517003 "Temporary external communication-error masking command, address 11.";
+CM_ BO_ 2147517019 "Response to communication-error masking command, address 11.";
+CM_ BO_ 2147500572 "Pack status, address 12.";
+CM_ BO_ 2147500588 "Voltage/current limits, address 12.";
+CM_ BO_ 2147500604 "Cell voltage extrema, address 12.";
+CM_ BO_ 2147500620 "Cell temperature extrema, address 12.";
+CM_ BO_ 2147500636 "Basic status, cycle, fault, alarm and protection, address 12.";
+CM_ BO_ 2147500652 "Module voltage extrema, address 12.";
+CM_ BO_ 2147500668 "Module temperature extrema, address 12.";
+CM_ BO_ 2147500684 "Charge/discharge inhibition, address 12.";
+CM_ BO_ 2147500700 "Extended fault register 1, address 12.";
+CM_ BO_ 2147500780 "Serial-number ASCII, address 12.";
+CM_ BO_ 2147500796 "Manufacturer ASCII, address 12.";
+CM_ BO_ 2147500812 "System/battery type, address 12.";
+CM_ BO_ 2147513116 "Hardware/software version info, address 12.";
+CM_ BO_ 2147513132 "System parameters, address 12.";
+CM_ BO_ 2147516940 "Sleep/awake command, address 12; no response.";
+CM_ BO_ 2147516956 "Charge/discharge command, address 12; no response.";
+CM_ BO_ 2147516972 "Set system model/module information, address 12.";
+CM_ BO_ 2147517004 "Temporary external communication-error masking command, address 12.";
+CM_ BO_ 2147517020 "Response to communication-error masking command, address 12.";
+CM_ BO_ 2147500573 "Pack status, address 13.";
+CM_ BO_ 2147500589 "Voltage/current limits, address 13.";
+CM_ BO_ 2147500605 "Cell voltage extrema, address 13.";
+CM_ BO_ 2147500621 "Cell temperature extrema, address 13.";
+CM_ BO_ 2147500637 "Basic status, cycle, fault, alarm and protection, address 13.";
+CM_ BO_ 2147500653 "Module voltage extrema, address 13.";
+CM_ BO_ 2147500669 "Module temperature extrema, address 13.";
+CM_ BO_ 2147500685 "Charge/discharge inhibition, address 13.";
+CM_ BO_ 2147500701 "Extended fault register 1, address 13.";
+CM_ BO_ 2147500781 "Serial-number ASCII, address 13.";
+CM_ BO_ 2147500797 "Manufacturer ASCII, address 13.";
+CM_ BO_ 2147500813 "System/battery type, address 13.";
+CM_ BO_ 2147513117 "Hardware/software version info, address 13.";
+CM_ BO_ 2147513133 "System parameters, address 13.";
+CM_ BO_ 2147516941 "Sleep/awake command, address 13; no response.";
+CM_ BO_ 2147516957 "Charge/discharge command, address 13; no response.";
+CM_ BO_ 2147516973 "Set system model/module information, address 13.";
+CM_ BO_ 2147517005 "Temporary external communication-error masking command, address 13.";
+CM_ BO_ 2147517021 "Response to communication-error masking command, address 13.";
+CM_ BO_ 2147500574 "Pack status, address 14.";
+CM_ BO_ 2147500590 "Voltage/current limits, address 14.";
+CM_ BO_ 2147500606 "Cell voltage extrema, address 14.";
+CM_ BO_ 2147500622 "Cell temperature extrema, address 14.";
+CM_ BO_ 2147500638 "Basic status, cycle, fault, alarm and protection, address 14.";
+CM_ BO_ 2147500654 "Module voltage extrema, address 14.";
+CM_ BO_ 2147500670 "Module temperature extrema, address 14.";
+CM_ BO_ 2147500686 "Charge/discharge inhibition, address 14.";
+CM_ BO_ 2147500702 "Extended fault register 1, address 14.";
+CM_ BO_ 2147500782 "Serial-number ASCII, address 14.";
+CM_ BO_ 2147500798 "Manufacturer ASCII, address 14.";
+CM_ BO_ 2147500814 "System/battery type, address 14.";
+CM_ BO_ 2147513118 "Hardware/software version info, address 14.";
+CM_ BO_ 2147513134 "System parameters, address 14.";
+CM_ BO_ 2147516942 "Sleep/awake command, address 14; no response.";
+CM_ BO_ 2147516958 "Charge/discharge command, address 14; no response.";
+CM_ BO_ 2147516974 "Set system model/module information, address 14.";
+CM_ BO_ 2147517006 "Temporary external communication-error masking command, address 14.";
+CM_ BO_ 2147517022 "Response to communication-error masking command, address 14.";
+CM_ BO_ 2147500575 "Pack status, address 15.";
+CM_ BO_ 2147500591 "Voltage/current limits, address 15.";
+CM_ BO_ 2147500607 "Cell voltage extrema, address 15.";
+CM_ BO_ 2147500623 "Cell temperature extrema, address 15.";
+CM_ BO_ 2147500639 "Basic status, cycle, fault, alarm and protection, address 15.";
+CM_ BO_ 2147500655 "Module voltage extrema, address 15.";
+CM_ BO_ 2147500671 "Module temperature extrema, address 15.";
+CM_ BO_ 2147500687 "Charge/discharge inhibition, address 15.";
+CM_ BO_ 2147500703 "Extended fault register 1, address 15.";
+CM_ BO_ 2147500783 "Serial-number ASCII, address 15.";
+CM_ BO_ 2147500799 "Manufacturer ASCII, address 15.";
+CM_ BO_ 2147500815 "System/battery type, address 15.";
+CM_ BO_ 2147513119 "Hardware/software version info, address 15.";
+CM_ BO_ 2147513135 "System parameters, address 15.";
+CM_ BO_ 2147516943 "Sleep/awake command, address 15; no response.";
+CM_ BO_ 2147516959 "Charge/discharge command, address 15; no response.";
+CM_ BO_ 2147516975 "Set system model/module information, address 15.";
+CM_ BO_ 2147517007 "Temporary external communication-error masking command, address 15.";
+CM_ BO_ 2147517023 "Response to communication-error masking command, address 15.";
+CM_ BO_ 1057 "Standard 11-bit equivalent of Pack status; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1058 "Standard 11-bit equivalent of Voltage/current limits; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1059 "Standard 11-bit equivalent of Cell voltage extrema; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1060 "Standard 11-bit equivalent of Cell temperature extrema; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1061 "Standard 11-bit equivalent of Status/fault/alarm/protection; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1062 "Standard 11-bit equivalent of Module voltage extrema; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1063 "Standard 11-bit equivalent of Module temperature extrema; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1064 "Standard 11-bit equivalent of Charge/discharge inhibition; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1065 "Standard 11-bit equivalent of Extended fault 1; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1070 "Standard 11-bit equivalent of Serial-number ASCII; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1071 "Standard 11-bit equivalent of Manufacturer ASCII; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1072 "Standard 11-bit equivalent of System/battery type; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1568 "Standard 11-bit equivalent of Sleep/awake command; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1569 "Standard 11-bit equivalent of Charge/discharge command; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1570 "Standard 11-bit equivalent of Set system/module information; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1572 "Standard 11-bit equivalent of Mask communication error; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1573 "Standard 11-bit equivalent of Mask command response; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1841 "Standard 11-bit equivalent of Hardware/software version; payload format is the same as the 29-bit frame.";
+CM_ BO_ 1842 "Standard 11-bit equivalent of System parameters; payload format is the same as the 29-bit frame.";
+
+BA_DEF_ "BusType" STRING ;
+BA_DEF_ "ProtocolType" STRING ;
+
+BA_DEF_DEF_ "BusType" "CAN";
+BA_DEF_DEF_ "ProtocolType" "Dyness HV CAN v1.20";
+
+CM_ SG_ 2147500624 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500624 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500625 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500625 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500626 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500626 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500627 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500627 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500628 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500628 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500629 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500629 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500630 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500630 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500631 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500631 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500632 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500632 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500633 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500633 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500634 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500634 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500635 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500635 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500636 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500636 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500637 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500637 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500638 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500638 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 2147500639 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 2147500639 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+CM_ SG_ 1061 Status_Mode "Basic Status (byte 0, bits 0-2): 0=Sleep, 1=Charge, 2=Discharge, 3=Idle, 4-7=Reserved.";
+VAL_ 1061 Status_Mode 0 "Sleep" 1 "Charge" 2 "Discharge" 3 "Idle" 4 "Reserved-4" 5 "Reserved-5" 6 "Reserved-6" 7 "Reserved-7" ;
+
+CM_ BO_ 2147500672 "Charge/discharge inhibition at address 0. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500672 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500672 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500672 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500672 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500673 "Charge/discharge inhibition at address 1. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500673 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500673 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500673 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500673 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500674 "Charge/discharge inhibition at address 2. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500674 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500674 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500674 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500674 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500675 "Charge/discharge inhibition at address 3. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500675 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500675 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500675 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500675 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500676 "Charge/discharge inhibition at address 4. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500676 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500676 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500676 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500676 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500677 "Charge/discharge inhibition at address 5. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500677 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500677 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500677 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500677 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500678 "Charge/discharge inhibition at address 6. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500678 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500678 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500678 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500678 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500679 "Charge/discharge inhibition at address 7. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500679 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500679 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500679 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500679 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500680 "Charge/discharge inhibition at address 8. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500680 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500680 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500680 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500680 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500681 "Charge/discharge inhibition at address 9. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500681 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500681 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500681 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500681 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500682 "Charge/discharge inhibition at address 10. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500682 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500682 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500682 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500682 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500683 "Charge/discharge inhibition at address 11. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500683 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500683 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500683 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500683 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500684 "Charge/discharge inhibition at address 12. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500684 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500684 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500684 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500684 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500685 "Charge/discharge inhibition at address 13. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500685 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500685 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500685 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500685 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500686 "Charge/discharge inhibition at address 14. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500686 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500686 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500686 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500686 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 2147500687 "Charge/discharge inhibition at address 15. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 2147500687 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 2147500687 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 2147500687 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 2147500687 Discharge_Forbidden 170 "Forbidden" ;
+CM_ BO_ 1064 "Standard 11-bit charge/discharge inhibition frame. Byte 0: charge forbidden; byte 1: discharge forbidden. 0xAA is effect, all other values are NULL.";
+CM_ SG_ 1064 Charge_Forbidden "Charge forbidden mark. 0xAA means charge is forbidden; all other values are inactive.";
+CM_ SG_ 1064 Discharge_Forbidden "Discharge forbidden mark. 0xAA means discharge is forbidden; all other values are inactive.";
+VAL_ 1064 Charge_Forbidden 170 "Forbidden" ;
+VAL_ 1064 Discharge_Forbidden 170 "Forbidden" ;
+CM_ SG_ 2147500624 Balance_Charge_Request "System balancing request only. Individual active shunts cannot be inferred.";
+CM_ SG_ 2147500576 Max_Discharge_Current "Signed protocol value. Dashboard displays its absolute magnitude.";
+CM_ BO_ 2566887169 "CAN0 and CAN1 tower 1. Start cell 1,4,...,178. Three consecutive cells per frame. Check byte must equal 255 - B0. Validate externally.";
+CM_ SG_ 2566887169 Cell_Code_1 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887169 Adjacent_1 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ SG_ 2566887169 Cell_Code_2 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887169 Adjacent_2 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ SG_ 2566887169 Cell_Code_3 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887169 Adjacent_3 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ BO_ 2566887425 "CAN0 and CAN1 tower 1. First probe 1 or 7, two per module. Ignore raw 255. Check byte must equal 255 - B0. Validate externally.";
+CM_ BO_ 2566887937 "CAN0 and CAN1. Sequence 0x40 voltage and current, 0x41 cell extrema and module count. Byte 7 is sequence dependent.";
+CM_ BO_ 2566910465 "CAN1. Byte 7 repeats tower address. Byte 6 unknown.";
+CM_ BO_ 2566910721 "CAN1. Temperature extrema match probes. Ignore temperature byte 255. Negative current indicates discharge.";
+CM_ BO_ 2566910977 "CAN1. Module numbers 1-6. Voltage locations cross-checked. Temperature locations remain tentative.";
+CM_ BO_ 2566911233 "CAN1. Only the repeated address is identified. Bytes 0-6 were static during idle.";
+CM_ BO_ 2566911489 "CAN1. W0 and W2 usually equal. Bytes 4-7 were stable per tower at idle. Purpose and units unknown.";
+CM_ BO_ 2566887170 "CAN0 and CAN1 tower 2. Start cell 1,4,...,178. Three consecutive cells per frame. Check byte must equal 255 - B0. Validate externally.";
+CM_ SG_ 2566887170 Cell_Code_1 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887170 Adjacent_1 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ SG_ 2566887170 Cell_Code_2 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887170 Adjacent_2 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ SG_ 2566887170 Cell_Code_3 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887170 Adjacent_3 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ BO_ 2566887426 "CAN0 and CAN1 tower 2. First probe 1 or 7, two per module. Ignore raw 255. Check byte must equal 255 - B0. Validate externally.";
+CM_ BO_ 2566887938 "CAN0 and CAN1. Sequence 0x40 voltage and current, 0x41 cell extrema and module count. Byte 7 is sequence dependent.";
+CM_ BO_ 2566910466 "CAN1. Byte 7 repeats tower address. Byte 6 unknown.";
+CM_ BO_ 2566910722 "CAN1. Temperature extrema match probes. Ignore temperature byte 255. Negative current indicates discharge.";
+CM_ BO_ 2566910978 "CAN1. Module numbers 1-6. Voltage locations cross-checked. Temperature locations remain tentative.";
+CM_ BO_ 2566911234 "CAN1. Only the repeated address is identified. Bytes 0-6 were static during idle.";
+CM_ BO_ 2566911490 "CAN1. W0 and W2 usually equal. Bytes 4-7 were stable per tower at idle. Purpose and units unknown.";
+CM_ BO_ 2566887171 "CAN0 and CAN1 tower 3. Start cell 1,4,...,178. Three consecutive cells per frame. Check byte must equal 255 - B0. Validate externally.";
+CM_ SG_ 2566887171 Cell_Code_1 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887171 Adjacent_1 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ SG_ 2566887171 Cell_Code_2 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887171 Adjacent_2 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ SG_ 2566887171 Cell_Code_3 "V = 3.2 + 0.0025 * code. Use unsigned if CAN0 0x4230 minimum exceeds 3200 mV except 0xFFFF. Otherwise signed int8, including at startup.";
+CM_ SG_ 2566887171 Adjacent_3 "Idle pattern = 8 * module number + 5. Low bits 101. No confirmed cell balancing flags.";
+CM_ BO_ 2566887427 "CAN0 and CAN1 tower 3. First probe 1 or 7, two per module. Ignore raw 255. Check byte must equal 255 - B0. Validate externally.";
+CM_ BO_ 2566887939 "CAN0 and CAN1. Sequence 0x40 voltage and current, 0x41 cell extrema and module count. Byte 7 is sequence dependent.";
+CM_ BO_ 2566910467 "CAN1. Byte 7 repeats tower address. Byte 6 unknown.";
+CM_ BO_ 2566910723 "CAN1. Temperature extrema match probes. Ignore temperature byte 255. Negative current indicates discharge.";
+CM_ BO_ 2566910979 "CAN1. Module numbers 1-6. Voltage locations cross-checked. Temperature locations remain tentative.";
+CM_ BO_ 2566911235 "CAN1. Only the repeated address is identified. Bytes 0-6 were static during idle.";
+CM_ BO_ 2566911491 "CAN1. W0 and W2 usually equal. Bytes 4-7 were stable per tower at idle. Purpose and units unknown.";
+CM_ BO_ 2566887936 "CAN0. First byte 0x42 observed. Payload interpretation unknown.";
+CM_ BO_ 2566888400 "Both buses. Repeated payload. Payload interpretation unknown.";
+CM_ BO_ 2566889472 "CAN0. Payload interpretation unknown.";
+CM_ BO_ 2566889473 "CAN0. Payload interpretation unknown.";
+CM_ BO_ 2566911232 "CAN1. All zero at idle. Payload interpretation unknown.";
+CM_ BO_ 2164235769 "CAN1. Byte 5 cycled through 1-3. Payload interpretation unknown.";
+CM_ BO_ 2566888146 "CAN0. Same combined measurements on D2 and F9. Do not sum. Signed power W = Current * Pack_Voltage. Check byte must equal 255 - B0. Validate externally.";
+CM_ SG_ 2566888146 Experimental_Charge_Wh "Experimental only. Four counts tracked 40 Wh. Only low byte changed. Width, rollover and lifetime total unknown.";
+CM_ SG_ 2566888146 Experimental_Discharge_Wh "Experimental only. Four counts tracked 40 Wh. Only low byte changed. Width, rollover and lifetime total unknown.";
+CM_ SG_ 2566888146 S01_Raw_B1 "Candidate W1 and W4 x 2.5 mV extrema differ by 2 mV. B3 and B6 may locate modules.";
+CM_ SG_ 2566888146 S05_Raw_B5 "Candidate W5 x 0.1 percent SOC. Only tested at 32 percent.";
+CM_ SG_ 2566888146 S06_Raw_B1 "B1 = 6 and B4 = 30 match module and cell counts. Unconfirmed.";
+CM_ SG_ 2566888146 S0B_Raw_B5 "Cycles through 1-3 on CAN1 only. Payload differs on CAN0.";
+CM_ SG_ 2566888146 S0E_Raw_B2 "Observed different values on CAN0 and CAN1.";
+CM_ BO_ 2566888185 "CAN1. Same combined measurements on D2 and F9. Do not sum. Signed power W = Current * Pack_Voltage. Check byte must equal 255 - B0. Validate externally.";
+CM_ SG_ 2566888185 Experimental_Charge_Wh "Experimental only. Four counts tracked 40 Wh. Only low byte changed. Width, rollover and lifetime total unknown.";
+CM_ SG_ 2566888185 Experimental_Discharge_Wh "Experimental only. Four counts tracked 40 Wh. Only low byte changed. Width, rollover and lifetime total unknown.";
+CM_ SG_ 2566888185 S01_Raw_B1 "Candidate W1 and W4 x 2.5 mV extrema differ by 2 mV. B3 and B6 may locate modules.";
+CM_ SG_ 2566888185 S05_Raw_B5 "Candidate W5 x 0.1 percent SOC. Only tested at 32 percent.";
+CM_ SG_ 2566888185 S06_Raw_B1 "B1 = 6 and B4 = 30 match module and cell counts. Unconfirmed.";
+CM_ SG_ 2566888185 S0B_Raw_B5 "Cycles through 1-3 on CAN1 only. Payload differs on CAN0.";
+CM_ SG_ 2566888185 S0E_Raw_B2 "Observed different values on CAN0 and CAN1.";
